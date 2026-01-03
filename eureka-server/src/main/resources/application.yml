@@ -1,0 +1,14 @@
+server:
+  port: 8761 # Port standard pour Eureka
+eureka:
+  client:
+    # Le serveur ne s'enregistre pas lui-même
+    register-with-eureka: false
+    fetch-registry: false
+logging:
+  level:
+    # Réduction du bruit dans les logs
+    com.netflix.eureka: OFF
+    com.netflix.discovery: OFF
+
+# Local touch: normalised file formatting
